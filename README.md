@@ -15,6 +15,10 @@ The product direction is intentionally gritty and operational, like a camera rig
 
 ## Screenshots
 
+Movie poster inspiration:
+
+![Nightcrawler Movie Poster](screenshots/Nightcrawlerfilm.jpg)
+
 Main app view:
 
 ![Nightcrawler App Screenshot](screenshots/Screenshot%202026-05-04%20at%2012.07.09%E2%80%AFAM.png)
@@ -39,6 +43,17 @@ So for now, this is kept as a local-first build while I tighten behavior.
   - Postgres table for incident records
   - Realtime updates for incoming incidents
 - **Seed API route (`/api/seed`)**: injects official Bengaluru crime/crash data for the map
+
+## Run Locally
+
+```bash
+bun install
+bun run dev
+```
+
+Then open:
+
+`http://localhost:3000`
 
 ## Current Direction
 
